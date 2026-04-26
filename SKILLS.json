@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-04-26",
+  "total_skills": 65,
+  "categories": {
+    "infrastructure": {
+      "name": "基础设施 & 运维",
+      "skills": [
+        {"name": "healthcheck", "location": "npm-global", "path": "skills/healthcheck", "trigger": "安全审计|防火墙|SSH加固|风险|版本状态"},
+        {"name": "node-connect", "location": "npm-global", "path": "skills/node-connect", "trigger": "配对失败|Tailscale|VPS|bootstrap token"},
+        {"name": "session-logs", "location": "npm-global", "path": "skills/session-logs", "trigger": "会话日志|分析历史"}
+      ]
+    },
+    "finance": {
+      "name": "A股 & 金融分析",
+      "skills": [
+        {"name": "a-share-analyzer", "location": "local", "path": "~/.openclaw/skills/a-share-analyzer", "trigger": "A股分析|股票分析|财报|个股研究"},
+        {"name": "a-share-technical", "location": "local", "path": "~/.openclaw/skills/a-share-technical", "trigger": "技术分析|K线|均线|MACD|买卖点|支撑压力"},
+        {"name": "a-share-comprehensive", "location": "local", "path": "~/.openclaw/skills/a-share-comprehensive", "trigger": "综合分析|全面分析|基本面+技术面"},
+        {"name": "a-share-daily", "location": "local", "path": "~/.openclaw/skills/a-share-daily", "trigger": "股市早报|早间新闻|收盘总结|今日行情|复盘"},
+        {"name": "github-trending", "location": "local", "path": "~/.openclaw/skills/github-trending", "trigger": "GitHub热点|GitHub趋势|trending|热门仓库|开源项目"}
+      ]
+    },
+    "communication": {
+      "name": "通信 & 社交",
+      "skills": [
+        {"name": "qqbot-channel", "location": "extension:qqbot", "path": "extensions/qqbot/skills/qqbot-channel", "trigger": "QQ频道|子频道|成员|帖子|公告|日程"},
+        {"name": "qqbot-media", "location": "extension:qqbot", "path": "extensions/qqbot/skills/qqbot-media", "trigger": "QQ图片|QQ语音|QQ视频|QQ文件"},
+        {"name": "qqbot-remind", "location": "extension:qqbot", "path": "extensions/qqbot/skills/qqbot-remind", "trigger": "QQ提醒|定时|日程"},
+        {"name": "discord", "location": "npm-global", "path": "skills/discord", "trigger": "Discord"},
+        {"name": "slack", "location": "npm-global", "path": "skills/slack", "trigger": "Slack|反应|固定"},
+        {"name": "imsg", "location": "npm-global", "path": "skills/imsg", "trigger": "iMessage|短信"},
+        {"name": "bluebubbles", "location": "npm-global", "path": "skills/bluebubbles", "trigger": "BlueBubbles|iMessage"},
+        {"name": "wacli", "location": "npm-global", "path": "skills/wacli", "trigger": "WhatsApp|wa"}
+      ]
+    },
+    "notes": {
+      "name": "笔记 & 知识管理",
+      "skills": [
+        {"name": "notion", "location": "npm-global", "path": "skills/notion", "trigger": "Notion"},
+        {"name": "obsidian", "location": "npm-global", "path": "skills/obsidian", "trigger": "Obsidian"},
+        {"name": "bear-notes", "location": "npm-global", "path": "skills/bear-notes", "trigger": "Bear|笔记"},
+        {"name": "apple-notes", "location": "npm-global", "path": "skills/apple-notes", "trigger": "Apple Notes"},
+        {"name": "wiki-maintainer", "location": "extension:memory-wiki", "path": "extensions/memory-wiki/skills/wiki-maintainer", "trigger": "wiki|知识库"},
+        {"name": "obsidian-vault-maintainer", "location": "extension:memory-wiki", "path": "extensions/memory-wiki/skills/obsidian-vault-maintainer", "trigger": "Obsidian|库维护"}
+      ]
+    },
+    "music": {
+      "name": "音乐 & 媒体播放",
+      "skills": [
+        {"name": "spotify-player", "location": "npm-global", "path": "skills/spotify-player", "trigger": "Spotify"},
+        {"name": "songsee", "location": "npm-global", "path": "skills/songsee", "trigger": "频谱图|音频可视化"},
+        {"name": "sonoscli", "location": "npm-global", "path": "skills/sonoscli", "trigger": "Sonos"}
+      ]
+    },
+    "voice": {
+      "name": "语音 & 音频",
+      "skills": [
+        {"name": "openai-whisper", "location": "npm-global", "path": "skills/openai-whisper", "trigger": "语音转文字|本地Whisper"},
+        {"name": "openai-whisper-api", "location": "npm-global", "path": "skills/openai-whisper-api", "trigger": "Whisper API|转录"},
+        {"name": "sherpa-onnx-tts", "location": "npm-global", "path": "skills/sherpa-onnx-tts", "trigger": "本地TTS|离线语音"},
+        {"name": "sag", "location": "npm-global", "path": "skills/sag", "trigger": "ElevenLabs|TTS"},
+        {"name": "voice-call", "location": "npm-global", "path": "skills/voice-call", "trigger": "语音通话|voice call"}
+      ]
+    },
+    "smarthome": {
+      "name": "智能家居 & 生活",
+      "skills": [
+        {"name": "weather", "location": "npm-global", "path": "skills/weather", "trigger": "天气|温度|预报"},
+        {"name": "openhue", "location": "npm-global", "path": "skills/openhue", "trigger": "Hue|飞利浦灯"},
+        {"name": "blucli", "location": "npm-global", "path": "skills/blucli", "trigger": "BluOS"},
+        {"name": "eightctl", "location": "npm-global", "path": "skills/eightctl", "trigger": "Eight Sleep"}
+      ]
+    },
+    "coding": {
+      "name": "开发 & 编码",
+      "skills": [
+        {"name": "coding-agent", "location": "npm-global", "path": "skills/coding-agent", "trigger": "编码|Codex|Claude Code"},
+        {"name": "github", "location": "npm-global", "path": "skills/github", "trigger": "GitHub|PR|Issues|CI"},
+        {"name": "gh-issues", "location": "npm-global", "path": "skills/gh-issues", "trigger": "GitHub Issues"},
+        {"name": "summarize", "location": "npm-global", "path": "skills/summarize", "trigger": "摘要|总结|URL|播客"},
+        {"name": "canvas", "location": "npm-global", "path": "skills/canvas", "trigger": "Canvas|HTML展示"},
+        {"name": "acp-router", "location": "extension:acpx", "path": "extensions/acpx/skills/acp-router", "trigger": "路由|Agent"},
+        {"name": "prose", "location": "extension:open-prose", "path": "extensions/open-prose/skills/prose", "trigger": "Prose|OpenProse"},
+        {"name": "diffs", "location": "extension:diffs", "path": "extensions/diffs/skills/diffs", "trigger": "diff|差异"}
+      ]
+    },
+    "productivity": {
+      "name": "效率工具",
+      "skills": [
+        {"name": "1password", "location": "npm-global", "path": "skills/1password", "trigger": "1Password|密码|密钥"},
+        {"name": "clawhub", "location": "npm-global", "path": "skills/clawhub", "trigger": "ClawHub|安装skill"},
+        {"name": "skill-creator", "location": "npm-global", "path": "skills/skill-creator", "trigger": "创建skill|改善skill|审核skill"},
+        {"name": "taskflow", "location": "npm-global", "path": "skills/taskflow", "trigger": "TaskFlow|任务流|工作流"},
+        {"name": "taskflow-inbox-triage", "location": "npm-global", "path": "skills/taskflow-inbox-triage", "trigger": "收件箱|分类|路由"},
+        {"name": "xurl", "location": "npm-global", "path": "skills/xurl", "trigger": "Twitter|X|推特"},
+        {"name": "gog", "location": "npm-global", "path": "skills/gog", "trigger": "Google|Gmail|日历"},
+        {"name": "goplaces", "location": "npm-global", "path": "skills/goplaces", "trigger": "Google Places|地点"},
+        {"name": "trello", "location": "npm-global", "path": "skills/trello", "trigger": "Trello"},
+        {"name": "tmux", "location": "npm-global", "path": "skills/tmux", "trigger": "tmux"},
+        {"name": "mcporter", "location": "npm-global", "path": "skills/mcporter", "trigger": "MCP|MCP服务器"},
+        {"name": "tavily", "location": "extension:tavily", "path": "extensions/tavily/skills/tavily", "trigger": "Tavily|搜索|研究"},
+        {"name": "nano-pdf", "location": "npm-global", "path": "skills/nano-pdf", "trigger": "PDF|编辑"},
+        {"name": "video-frames", "location": "npm-global", "path": "skills/video-frames", "trigger": "视频帧|ffmpeg"},
+        {"name": "camsnap", "location": "npm-global", "path": "skills/camsnap", "trigger": "摄像头|RTSP|ONVIF"},
+        {"name": "peekaboo", "location": "npm-global", "path": "skills/peekaboo", "trigger": "macOS UI|界面自动化"},
+        {"name": "gifgrep", "location": "npm-global", "path": "skills/gifgrep", "trigger": "GIF|搜索"},
+        {"name": "blogwatcher", "location": "npm-global", "path": "skills/blogwatcher", "trigger": "博客|RSS|监控"},
+        {"name": "model-usage", "location": "npm-global", "path": "skills/model-usage", "trigger": "模型用量|费用统计"},
+        {"name": "oracle", "location": "npm-global", "path": "skills/oracle", "trigger": "Oracle CLI"},
+        {"name": "ordercli", "location": "npm-global", "path": "skills/ordercli", "trigger": "Foodora|外卖订单"},
+        {"name": "things-mac", "location": "npm-global", "path": "skills/things-mac", "trigger": "Things 3|任务管理"},
+        {"name": "apple-reminders", "location": "npm-global", "path": "skills/apple-reminders", "trigger": "Apple Reminders|提醒"}
+      ]
+    }
+  }
+}
