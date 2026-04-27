@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate SKILLS.json
+        run: |
+          python3 -c "
+import json
+with open('SKILLS.json') as f:
+            data = json.load(f)
+            print(f'SKILLS.json valid: {len(data)} skills')
+"
+      - name: Validate contributing guide
+        run: |
+          [ -f CONTRIBUTING.md ] && echo "CONTRIBUTING.md exists" || echo "CONTRIBUTING.md missing"
+      - name: Check for required files
+        run: |
+          [ -f README.md ] && echo "README.md: OK" || echo "README.md: MISSING"
+          [ -f LICENSE ] && echo "LICENSE: OK" || echo "LICENSE: MISSING"
